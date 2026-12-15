@@ -35,9 +35,8 @@ export default function FAQPage() {
     ];
 
     return (
-        <div className="min-h-screen bg-[#08090E] text-slate-200 font-inter">
+        <div className="min-h-screen bg-white text-gray-800 font-inter">
             <PageHero
-                badge="Knowledge Base"
                 title="Frequently Asked Questions"
                 subtitle="Everything you need to know about PACE billing architecture, MikroTik integration, and payment automation."
             />
@@ -55,21 +54,21 @@ export default function FAQPage() {
                                 transition={{ delay: index * 0.05 }}
                                 className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
                                     isOpen 
-                                        ? 'border-purple-500/30 bg-[#0E111C]/90 shadow-[0_4px_25px_rgba(139,92,246,0.1)]' 
-                                        : 'border-white/10 bg-white/[0.02] hover:border-white/20'
+                                        ? 'border-purple-500/30 bg-white shadow-sm'
+                                        : 'border-gray-200 bg-white hover:border-primary/30'
                                 }`}
                             >
                                 <button
                                     onClick={() => setOpenFaq(isOpen ? null : index)}
                                     className="w-full flex items-center justify-between p-6 text-left cursor-pointer"
                                 >
-                                    <span className="font-semibold text-white text-base sm:text-lg pr-4">
+                                    <span className="font-semibold text-gray-900 text-base sm:text-lg pr-4">
                                         {faq.question}
                                     </span>
                                     <div className={`w-8 h-8 rounded-full border flex items-center justify-center shrink-0 transition-all ${
                                         isOpen 
-                                            ? 'border-purple-500/40 bg-purple-500/10 text-purple-300 rotate-45' 
-                                            : 'border-white/10 text-slate-400'
+                                            ? 'border-primary bg-primary text-white rotate-45'
+                                            : 'border-gray-200 text-gray-600'
                                     }`}>
                                         <span className="text-xl font-light leading-none">+</span>
                                     </div>
@@ -83,7 +82,7 @@ export default function FAQPage() {
                                             exit={{ height: 0, opacity: 0 }}
                                             transition={{ duration: 0.25, ease: 'easeOut' }}
                                         >
-                                            <div className="px-6 pb-6 pt-1 text-slate-300/85 text-sm sm:text-base leading-relaxed border-t border-white/[0.04]">
+                                            <div className="px-6 pb-6 pt-1 text-gray-700 text-sm sm:text-base leading-relaxed border-t border-gray-100">
                                                 {faq.answer}
                                             </div>
                                         </motion.div>
@@ -94,11 +93,11 @@ export default function FAQPage() {
                     })}
                 </div>
 
-                <div className="mt-16 text-center p-8 rounded-2xl bg-[#0E111C]/60 border border-white/10">
-                    <h3 className="text-lg font-semibold text-white mb-2">Have a question not listed here?</h3>
-                    <p className="text-xs text-slate-400 mb-6">Our technical team is available to assist you with custom topologies and requirements.</p>
+                <div className="mt-16 text-center p-8 rounded-2xl bg-white border border-gray-200">
+                    <h3 className="text-lg font-semibold text-gray-900 mb-2">Have a question not listed here?</h3>
+                    <p className="text-xs text-gray-600 mb-6">Our technical team is available to assist you with custom topologies and requirements.</p>
                     <Link href="/support">
-                        <button className="bg-purple-600 hover:bg-purple-500 text-white px-7 py-3 rounded-xl text-xs font-medium uppercase tracking-wider transition-all shadow-md shadow-purple-600/25 cursor-pointer">
+                        <button className="bg-primary hover:bg-primary-hover text-white px-7 py-3 rounded-lg text-sm font-semibold transition-colors cursor-pointer">
                             Contact Support
                         </button>
                     </Link>

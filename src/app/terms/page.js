@@ -40,9 +40,8 @@ export default function Terms() {
     ];
 
     return (
-        <div className="min-h-screen bg-[#08090E] text-slate-200 font-inter">
+        <div className="min-h-screen bg-white text-gray-800 font-inter">
             <PageHero
-                badge="Legal & Terms"
                 title="Terms of Service"
                 subtitle="Please review our operational guidelines and platform service agreements."
             />
@@ -51,9 +50,9 @@ export default function Terms() {
                 <motion.div 
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="mb-12 p-6 rounded-2xl bg-[#0E111C]/80 border border-white/10"
+                    className="mb-12 p-6 rounded-2xl bg-white border border-gray-200"
                 >
-                    <p className="text-slate-300 text-sm sm:text-base font-normal leading-relaxed">
+                    <p className="text-gray-700 text-sm sm:text-base font-normal leading-relaxed">
                         By accessing or utilizing PACE platforms and APIs, you agree to comply with the terms outlined below.
                     </p>
                 </motion.div>
@@ -66,12 +65,12 @@ export default function Terms() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: index * 0.05 }}
-                            className="bg-[#0E111C]/80 border border-white/10 p-6 sm:p-8 rounded-2xl"
+                            className="bg-white border border-gray-200 p-6 sm:p-8 rounded-2xl"
                         >
-                            <h3 className="text-base sm:text-lg font-semibold text-white mb-2 tracking-tight">
+                            <h3 className="text-base sm:text-lg font-semibold text-gray-900 mb-2 tracking-tight">
                                 {section.title}
                             </h3>
-                            <p className="text-slate-300/85 text-xs sm:text-sm font-normal leading-relaxed whitespace-pre-line">
+                            <p className="text-gray-700 text-xs sm:text-sm font-normal leading-relaxed whitespace-pre-line">
                                 {section.content}
                             </p>
                         </motion.div>

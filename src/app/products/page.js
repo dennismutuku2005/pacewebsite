@@ -87,14 +87,13 @@ export default function ProductsPage() {
     ];
 
     return (
-        <div className="min-h-screen bg-[#08090E] text-slate-200 font-inter">
+        <div className="min-h-screen bg-white text-gray-800 font-inter">
             <PageHero
-                badge="Product Ecosystem"
                 title="Unified Control Systems"
                 subtitle="A fully integrated stack of control systems to run and scale your internet service provider."
             />
 
-            <section className="py-20 bg-[#08090E]">
+            <section className="py-20 bg-white">
                 <div className="max-w-7xl mx-auto px-6 lg:px-12">
 
                     {/* Products Grid */}
@@ -107,25 +106,25 @@ export default function ProductsPage() {
                                     whileInView={{ opacity: 1, y: 0 }}
                                     viewport={{ once: true }}
                                     transition={{ delay: index * 0.08 }}
-                                    className="bg-[#0E111C]/80 rounded-2xl p-8 border border-white/10 h-full flex flex-col transition-all duration-300 relative overflow-hidden group hover:border-purple-500/30 hover:shadow-[0_10px_40px_rgba(139,92,246,0.1)]"
+                                    className="bg-white rounded-2xl p-8 border border-gray-200 h-full flex flex-col transition-all duration-300 relative overflow-hidden group hover:border-purple-500/30 hover:shadow-sm"
                                 >
                                     <div className="relative z-10 flex flex-col h-full">
-                                        <div className="w-12 h-12 bg-purple-500/10 border border-purple-500/20 rounded-xl flex items-center justify-center mb-5 text-purple-400">
+                                        <div className="w-12 h-12 bg-white border border-gray-200 rounded-xl flex items-center justify-center mb-5 text-primary">
                                             <span className="material-symbols-outlined text-2xl">
                                                 {product.icon}
                                             </span>
                                         </div>
 
-                                        <h3 className="text-xl font-semibold text-white mb-2 tracking-tight">{product.name}</h3>
-                                        <p className="text-slate-300/80 mb-6 flex-grow leading-relaxed text-xs sm:text-sm">
+                                        <h3 className="text-xl font-semibold text-gray-900 mb-2 tracking-tight">{product.name}</h3>
+                                        <p className="text-gray-700 mb-6 flex-grow leading-relaxed text-xs sm:text-sm">
                                             {product.description}
                                         </p>
 
-                                        <div className="space-y-2.5 border-t border-white/[0.08] pt-5">
+                                        <div className="space-y-2.5 border-t border-gray-200 pt-5">
                                             {product.features.map((feature, idx) => (
                                                 <div key={idx} className="flex items-center gap-2.5">
-                                                    <span className="text-purple-400 text-xs font-bold">✓</span>
-                                                    <span className="text-xs text-slate-300">{feature}</span>
+                                                    <span className="text-purple-700 text-xs font-bold">✓</span>
+                                                    <span className="text-xs text-gray-700">{feature}</span>
                                                 </div>
                                             ))}
                                         </div>
@@ -140,16 +139,16 @@ export default function ProductsPage() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="bg-gradient-to-r from-purple-950/30 via-[#0E111C] to-indigo-950/30 border border-purple-500/20 rounded-2xl p-10 lg:p-12 text-center relative overflow-hidden"
+                        className="bg-primary border border-primary rounded-xl p-10 lg:p-12 text-center relative overflow-hidden"
                     >
                         <div className="max-w-2xl mx-auto relative z-10">
                             <h3 className="text-2xl sm:text-3xl font-semibold mb-3 tracking-tight text-white">Seamless System Cohesion</h3>
-                            <p className="text-slate-300/85 text-sm sm:text-base mb-8 font-normal leading-relaxed">
+                            <p className="text-purple-100 text-sm sm:text-base mb-8 font-normal leading-relaxed">
                                 Our modules are not isolated software patches. They operate seamlessly on a single shared core engine. A subscriber payment triggers the ledger and activates the MikroTik session in real time.
                             </p>
 
                             <Link href="/apply">
-                                <button className="bg-purple-600 hover:bg-purple-500 text-white px-8 py-3.5 rounded-xl text-xs font-medium uppercase tracking-wider transition-all shadow-lg shadow-purple-600/25 active:scale-95 cursor-pointer">
+                                <button className="bg-white hover:bg-primary-hover text-primary hover:text-white px-8 py-3.5 rounded-lg text-sm font-semibold transition-colors active:scale-95 cursor-pointer">
                                     Get Started
                                 </button>
                             </Link>

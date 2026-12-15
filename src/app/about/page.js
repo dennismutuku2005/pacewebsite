@@ -6,9 +6,8 @@ import { motion } from 'framer-motion';
 
 export default function About() {
     return (
-        <div className="min-h-screen bg-[#08090E] text-slate-200 font-inter">
+        <div className="min-h-screen bg-white text-gray-800 font-inter">
             <PageHero
-                badge="About PACE"
                 title="Built for High-Growth WISPs"
                 subtitle="Empowering network providers with automated subscriber provisioning, M-Pesa billing, and MikroTik core orchestration."
             />
@@ -21,8 +20,8 @@ export default function About() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                     >
-                        <h3 className="text-2xl sm:text-3xl font-semibold tracking-tight text-white mb-6">Our Mission & Origin</h3>
-                        <div className="space-y-4 text-slate-300/85 font-normal leading-relaxed text-sm sm:text-base">
+                        <h3 className="text-2xl sm:text-3xl font-semibold tracking-tight text-gray-900 mb-6">Our Mission & Origin</h3>
+                        <div className="space-y-4 text-gray-700 font-normal leading-relaxed text-sm sm:text-base">
                             <p>
                                 Born from firsthand experience operating wireless ISP deployments, PACE was engineered because traditional legacy billing tools were sluggish, complicated, and fragile.
                             </p>
@@ -39,15 +38,14 @@ export default function About() {
                         initial={{ opacity: 0, scale: 0.95 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: true }}
-                        className="relative rounded-3xl h-[340px] sm:h-[380px] w-full flex items-center justify-center overflow-hidden border border-white/10 bg-[#0E111C]/90 shadow-2xl"
+                        className="relative rounded-3xl h-[340px] sm:h-[380px] w-full flex items-center justify-center overflow-hidden border border-gray-200 bg-white shadow-sm"
                     >
-                        <div className="absolute inset-0 bg-gradient-to-tr from-purple-600/15 via-transparent to-indigo-600/10" />
                         <Image
-                            src="/logo.png"
-                            alt="PACE Infrastructure"
-                            width={220}
-                            height={80}
-                            className="w-44 h-auto object-contain opacity-80"
+                            src="/pace-wisp-icon.png"
+                            alt="PACE WISP icon"
+                            width={128}
+                            height={128}
+                            className="h-28 w-28 object-contain"
                         />
                     </motion.div>
                 </div>
@@ -58,13 +56,13 @@ export default function About() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="bg-[#0E111C]/80 border border-white/10 rounded-2xl p-8 relative overflow-hidden group hover:border-purple-500/30 transition-all"
+                        className="bg-white border border-gray-200 rounded-2xl p-8 relative overflow-hidden group hover:border-purple-500/30 transition-all"
                     >
-                        <div className="w-12 h-12 bg-purple-500/10 border border-purple-500/20 rounded-xl flex items-center justify-center mb-5 text-purple-400">
+                        <div className="w-12 h-12 bg-white border border-gray-200 rounded-xl flex items-center justify-center mb-5 text-primary">
                             <span className="material-symbols-outlined text-2xl">route</span>
                         </div>
-                        <h3 className="text-xl font-semibold text-white mb-2">Our Mission</h3>
-                        <p className="text-slate-300/80 leading-relaxed font-normal text-xs sm:text-sm">
+                        <h3 className="text-xl font-semibold text-gray-900 mb-2">Our Mission</h3>
+                        <p className="text-gray-700 leading-relaxed font-normal text-xs sm:text-sm">
                             To empower network operators with seamless automation tools, enabling them to expand high-speed internet access without operational friction.
                         </p>
                     </motion.div>
@@ -74,13 +72,13 @@ export default function About() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.1 }}
-                        className="bg-[#0E111C]/80 border border-white/10 rounded-2xl p-8 relative overflow-hidden group hover:border-purple-500/30 transition-all"
+                        className="bg-white border border-gray-200 rounded-2xl p-8 relative overflow-hidden group hover:border-purple-500/30 transition-all"
                     >
-                        <div className="w-12 h-12 bg-purple-500/10 border border-purple-500/20 rounded-xl flex items-center justify-center mb-5 text-purple-400">
+                        <div className="w-12 h-12 bg-white border border-gray-200 rounded-xl flex items-center justify-center mb-5 text-primary">
                             <span className="material-symbols-outlined text-2xl">public</span>
                         </div>
-                        <h3 className="text-xl font-semibold text-white mb-2">Our Vision</h3>
-                        <p className="text-slate-300/80 leading-relaxed font-normal text-xs sm:text-sm">
+                        <h3 className="text-xl font-semibold text-gray-900 mb-2">Our Vision</h3>
+                        <p className="text-gray-700 leading-relaxed font-normal text-xs sm:text-sm">
                             To be the premier operating system for Internet Service Providers across emerging markets, scaling subscriber growth through rock-solid reliability.
                         </p>
                     </motion.div>
@@ -92,7 +90,7 @@ export default function About() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                 >
-                    <h3 className="text-2xl sm:text-3xl font-semibold tracking-tight text-white mb-10 text-center">Core Engineering Principles</h3>
+                    <h3 className="text-2xl sm:text-3xl font-semibold tracking-tight text-gray-900 mb-10 text-center">Core Engineering Principles</h3>
                     
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                         {[
@@ -112,12 +110,12 @@ export default function About() {
                                 icon: "handshake",
                             }
                         ].map((value, i) => (
-                            <div key={i} className="bg-[#0E111C]/80 p-8 rounded-2xl border border-white/10 hover:border-purple-500/30 transition-all">
-                                <div className="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 mb-5">
+                            <div key={i} className="bg-white p-8 rounded-2xl border border-gray-200 hover:border-purple-500/30 transition-all">
+                                <div className="w-10 h-10 rounded-xl bg-white border border-gray-200 flex items-center justify-center text-primary mb-5">
                                     <span className="material-symbols-outlined text-xl">{value.icon}</span>
                                 </div>
-                                <h4 className="text-lg font-semibold mb-2 text-white">{value.title}</h4>
-                                <p className="text-slate-300/80 leading-relaxed font-normal text-xs sm:text-sm">{value.desc}</p>
+                                <h4 className="text-lg font-semibold mb-2 text-gray-900">{value.title}</h4>
+                                <p className="text-gray-700 leading-relaxed font-normal text-xs sm:text-sm">{value.desc}</p>
                             </div>
                         ))}
                     </div>

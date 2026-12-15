@@ -105,7 +105,7 @@ export default function Testimonials() {
 
                                 {/* Author Info */}
                                 <div className="flex items-center gap-3 border-t border-gray-100 pt-4">
-                                    <div className="w-10 h-10 bg-gradient-to-br from-tappi-purple to-tappi-purple-dark rounded-full flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
+                                    <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
                                         {testimonial.image}
                                     </div>
                                     <div className="min-w-0">
@@ -156,7 +156,7 @@ export default function Testimonials() {
 
                                 {/* Author Info */}
                                 <div className="flex items-center gap-3 border-t border-gray-100 pt-4">
-                                    <div className="w-10 h-10 bg-gradient-to-br from-tappi-green to-green-600 rounded-full flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
+                                    <div className="w-10 h-10 bg-tertiary rounded-full flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
                                         {testimonial.image}
                                     </div>
                                     <div className="min-w-0">
@@ -177,7 +177,7 @@ export default function Testimonials() {
                             Ready to join these successful WISPs?
                         </p>
                         <a href="/apply">
-                            <button className="bg-tappi-purple text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-tappi-purple-dark transition-all">
+                            <button className="bg-primary text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-primary-hover transition-all">
                                 Start Your Journey
                             </button>
                         </a>

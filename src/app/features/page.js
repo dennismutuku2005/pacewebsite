@@ -2,6 +2,7 @@
 import React from 'react';
 import PageHero from "../components/PageHero";
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from 'framer-motion';
 
 export default function Features() {
@@ -75,69 +76,123 @@ export default function Features() {
     ];
 
     return (
-        <div className="min-h-screen bg-[#08090E] text-slate-200 font-inter">
+        <div className="min-h-screen bg-white text-gray-800 font-inter">
             <PageHero
-                badge="Feature Suite"
                 title="Engineered for Scalable WISPs"
                 subtitle="High-performance billing, subscriber provisioning, and MikroTik automation tools."
             />
 
-            {/* Features Feed */}
-            <div className="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-                {features.map((feature, index) => {
-                    const isReversed = index % 2 !== 0;
-
-                    return (
-                        <div key={index} className={`${index > 0 ? 'mt-24' : ''}`}>
-                            <div className={`flex flex-col ${isReversed ? 'md:flex-row-reverse' : 'md:flex-row'} items-center gap-10 lg:gap-16`}>
-                                <motion.div 
-                                    initial={{ opacity: 0, x: isReversed ? 20 : -20 }}
-                                    whileInView={{ opacity: 1, x: 0 }}
-                                    viewport={{ once: true }}
-                                    className="flex-1"
-                                >
-                                    <div className="w-14 h-14 bg-purple-500/10 rounded-2xl flex items-center justify-center text-purple-400 mb-6 border border-purple-500/20">
-                                        <span className="material-symbols-outlined text-2xl">{feature.icon}</span>
-                                    </div>
-                                    <h3 className="text-2xl sm:text-3xl font-semibold text-white mb-3 tracking-tight">{feature.title}</h3>
-                                    <p className="text-sm sm:text-base text-slate-300/80 leading-relaxed mb-6">
-                                        {feature.description}
-                                    </p>
-                                    <ul className="space-y-3 mb-8">
-                                        {feature.benefits.map((benefit, i) => (
-                                            <li key={i} className="flex items-center gap-3 text-slate-300 text-xs sm:text-sm font-medium">
-                                                <span className="text-emerald-400 font-bold">✓</span>
-                                                {benefit}
-                                            </li>
-                                        ))}
-                                    </ul>
-                                    <Link href="/apply">
-                                        <button className="bg-purple-600 hover:bg-purple-500 text-white px-6 py-3 rounded-xl text-xs font-medium uppercase tracking-wider transition-all shadow-md shadow-purple-600/25 active:scale-95 cursor-pointer">
-                                            Get Started
-                                        </button>
-                                    </Link>
-                                </motion.div>
-
-                                <motion.div 
-                                    initial={{ opacity: 0, scale: 0.96 }}
-                                    whileInView={{ opacity: 1, scale: 1 }}
-                                    viewport={{ once: true }}
-                                    transition={{ delay: 0.1 }}
-                                    className="flex-1 w-full"
-                                >
-                                    <div className="bg-[#0E111C]/80 rounded-3xl p-8 border border-white/10 h-[260px] sm:h-[320px] lg:h-[360px] flex items-center justify-center shadow-xl group relative overflow-hidden">
-                                        <div className="absolute inset-0 bg-gradient-to-br from-purple-600/10 via-transparent to-transparent"></div>
-                                        <span className="material-symbols-outlined text-7xl sm:text-8xl text-purple-400/30 group-hover:scale-110 group-hover:text-purple-400/50 transition-all duration-500 relative z-10">{feature.icon}</span>
-                                    </div>
-                                </motion.div>
+            <section className="bg-white px-6 py-16 sm:py-20">
+                <div className="mx-auto max-w-7xl space-y-20 lg:space-y-28">
+                    <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-14">
+                        <motion.figure
+                            initial={{ opacity: 0, y: 12 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            className="overflow-hidden rounded-xl border border-gray-200 bg-white p-2"
+                        >
+                            <div className="relative aspect-[2/1] overflow-hidden rounded-lg">
+                                <Image
+                                    src="/income-analytics.png"
+                                    alt="PACE income analytics and revenue trend chart"
+                                    fill
+                                    sizes="(min-width: 1024px) 600px, calc(100vw - 48px)"
+                                    className="object-contain"
+                                />
                             </div>
-                        </div>
-                    );
-                })}
-            </div>
+                        </motion.figure>
+                        <motion.div
+                            initial={{ opacity: 0, y: 12 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            className="max-w-xl"
+                        >
+                            <h2 className="text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl">
+                                Revenue reporting that stays close to your operations.
+                            </h2>
+                            <p className="mt-4 text-base leading-relaxed text-gray-600">
+                                Review income over time, compare reporting periods, and export your financial data from one place.
+                            </p>
+                            <Link
+                                href="/pricing"
+                                className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-hover"
+                            >
+                                View pricing
+                                <span aria-hidden="true">→</span>
+                            </Link>
+                        </motion.div>
+                    </div>
+
+                    <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-14">
+                        <motion.div
+                            initial={{ opacity: 0, y: 12 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            className="max-w-xl lg:order-1"
+                        >
+                            <h2 className="text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl">
+                                Manage MikroTik routers with a clearer view.
+                            </h2>
+                            <p className="mt-4 text-base leading-relaxed text-gray-600">
+                                Check router status, system health, uptime, and payment configuration in your network workspace.
+                            </p>
+                            <Link
+                                href="/products"
+                                className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-hover"
+                            >
+                                Explore products
+                                <span aria-hidden="true">→</span>
+                            </Link>
+                        </motion.div>
+                        <motion.figure
+                            initial={{ opacity: 0, y: 12 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            className="overflow-hidden rounded-xl border border-gray-200 bg-white p-2 lg:order-2"
+                        >
+                            <div className="relative aspect-[2/1] overflow-hidden rounded-lg">
+                                <Image
+                                    src="/router-management.png"
+                                    alt="PACE MikroTik router management table"
+                                    fill
+                                    sizes="(min-width: 1024px) 600px, calc(100vw - 48px)"
+                                    className="object-contain"
+                                />
+                            </div>
+                        </motion.figure>
+                    </div>
+                </div>
+            </section>
+
+            <section className="border-t border-gray-200 bg-white px-6 py-16 sm:py-20">
+                <div className="mx-auto max-w-7xl">
+                    <h2 className="mb-8 text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
+                        Tools for the day-to-day work of an ISP
+                    </h2>
+                    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        {features.map((feature) => (
+                            <article key={feature.title} className="rounded-xl border border-gray-200 bg-white p-6">
+                                <span className="material-symbols-outlined text-2xl text-primary" aria-hidden="true">
+                                    {feature.icon}
+                                </span>
+                                <h3 className="mt-4 text-lg font-semibold text-gray-900">{feature.title}</h3>
+                                <p className="mt-2 text-sm leading-relaxed text-gray-600">{feature.description}</p>
+                                <ul className="mt-5 space-y-2 border-t border-gray-200 pt-4">
+                                    {feature.benefits.map((benefit) => (
+                                        <li key={benefit} className="flex items-start gap-2 text-sm text-gray-700">
+                                            <span aria-hidden="true" className="font-semibold text-primary">✓</span>
+                                            {benefit}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </article>
+                        ))}
+                    </div>
+                </div>
+            </section>
 
             {/* CTA Section */}
-            <div className="relative overflow-hidden py-24 border-t border-white/[0.06] bg-gradient-to-b from-[#08090E] to-[#0E111C]">
+            <div className="relative overflow-hidden py-24 border-t border-primary bg-primary">
                 <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center relative z-10">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -147,17 +202,17 @@ export default function Features() {
                         <h2 className="text-3xl lg:text-4xl font-semibold text-white mb-4 tracking-tight">
                             Ready to Upgrade Your ISP Operations?
                         </h2>
-                        <p className="text-base text-slate-300/80 mb-8 max-w-xl mx-auto font-normal">
+                        <p className="text-base text-purple-100 mb-8 max-w-xl mx-auto font-normal">
                             Join hundreds of WISPs running automated billing and MikroTik core orchestration.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-3.5 justify-center">
                             <Link href="/apply">
-                                <button className="bg-purple-600 hover:bg-purple-500 text-white px-8 py-3.5 rounded-xl text-xs font-medium uppercase tracking-wider transition-all shadow-lg shadow-purple-600/25 cursor-pointer">
+                                <button className="bg-white hover:bg-primary-hover text-primary hover:text-white px-8 py-3.5 rounded-lg text-sm font-semibold transition-colors cursor-pointer">
                                     Get Started
                                 </button>
                             </Link>
                             <Link href="/pricing">
-                                <button className="px-8 py-3.5 border border-white/10 bg-white/[0.04] hover:bg-white/[0.08] text-white rounded-xl text-xs font-medium uppercase tracking-wider transition-all backdrop-blur-md cursor-pointer">
+                                <button className="px-8 py-3.5 border border-white/40 bg-primary hover:bg-primary-hover text-white rounded-lg text-sm font-semibold transition-colors cursor-pointer">
                                     View Pricing
                                 </button>
                             </Link>

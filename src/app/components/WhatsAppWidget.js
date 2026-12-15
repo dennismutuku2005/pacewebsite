@@ -10,7 +10,7 @@ export default function WhatsAppWidget() {
                 target="_blank" 
                 rel="noopener noreferrer"
                 aria-label="Chat with Support on WhatsApp"
-                className="group flex items-center gap-3 px-4 py-2.5 rounded-full border border-white/10 bg-[#0E111C]/90 hover:bg-[#131726] text-white shadow-[0_12px_40px_rgba(0,0,0,0.7)] backdrop-blur-xl transition-all duration-300 hover:scale-105 hover:border-emerald-500/40 hover:shadow-[0_12px_40px_rgba(16,185,129,0.2)] cursor-pointer"
+                className="group flex min-h-11 items-center gap-3 rounded-full border border-gray-200 bg-white px-4 py-2.5 text-gray-900 shadow-md transition-all duration-200 hover:border-emerald-300 hover:bg-gray-50 cursor-pointer"
             >
                 {/* Official Crisp WhatsApp SVG Icon Badge */}
                 <div className="w-8 h-8 rounded-full bg-[#25D366] flex items-center justify-center text-white shrink-0 shadow-md shadow-[#25D366]/40 group-hover:scale-105 transition-transform">
@@ -21,10 +21,10 @@ export default function WhatsAppWidget() {
                 
                 {/* Text Label */}
                 <div className="flex flex-col text-left pr-1">
-                    <span className="text-[12px] font-semibold text-white tracking-tight leading-tight group-hover:text-emerald-300 transition-colors">
+                    <span className="text-[12px] font-semibold text-gray-900 tracking-tight leading-tight group-hover:text-emerald-700 transition-colors">
                         Need Help?
                     </span>
-                    <span className="text-[10px] text-slate-400 flex items-center gap-1.5 mt-0.5">
+                    <span className="text-[10px] text-gray-600 flex items-center gap-1.5 mt-0.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
                         Chat on WhatsApp
                     </span>

@@ -47,13 +47,13 @@ export default function FAQ() {
                     {faqs.map((faq, index) => (
                         <div
                             key={index}
-                            className="border border-gray-200 rounded-2xl bg-gray-50 overflow-hidden transition-all duration-300 hover:border-tappi-purple/30"
+                            className="border border-gray-200 rounded-xl bg-gray-50 overflow-hidden transition-all duration-300 hover:border-purple-300"
                         >
                             <button
                                 onClick={() => setOpenIndex(index === openIndex ? -1 : index)}
                                 className="w-full flex items-center justify-between p-6 text-left"
                             >
-                                <span className={`font-bold text-lg ${openIndex === index ? 'text-tappi-purple' : 'text-gray-900'}`}>{faq.question}</span>
+                                <span className={`font-bold text-lg ${openIndex === index ? 'text-primary' : 'text-gray-900'}`}>{faq.question}</span>
                                 <span className={`transform transition-transform duration-300 ${openIndex === index ? 'rotate-180' : ''}`}>
                                     <svg className="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
