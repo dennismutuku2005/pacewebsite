@@ -89,17 +89,15 @@ export default function Features() {
                             initial={{ opacity: 0, y: 12 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="overflow-hidden rounded-xl border border-gray-200 bg-white p-2"
+                            className="overflow-x-auto rounded-xl border border-gray-200 bg-white p-1.5 sm:overflow-hidden sm:p-2"
                         >
-                            <div className="relative aspect-[2/1] overflow-hidden rounded-lg">
-                                <Image
-                                    src="/income-analytics.png"
-                                    alt="PACE income analytics and revenue trend chart"
-                                    fill
-                                    sizes="(min-width: 1024px) 600px, calc(100vw - 48px)"
-                                    className="object-contain"
-                                />
-                            </div>
+                            <Image
+                                src="/income-analytics.png"
+                                alt="PACE income analytics and revenue trend chart"
+                                width={1600}
+                                height={800}
+                                className="block h-auto w-[620px] max-w-none rounded-lg sm:w-full sm:max-w-full"
+                            />
                         </motion.figure>
                         <motion.div
                             initial={{ opacity: 0, y: 12 }}
@@ -148,17 +146,15 @@ export default function Features() {
                             initial={{ opacity: 0, y: 12 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="overflow-hidden rounded-xl border border-gray-200 bg-white p-2 lg:order-2"
+                            className="overflow-x-auto rounded-xl border border-gray-200 bg-white p-1.5 sm:overflow-hidden sm:p-2 lg:order-2"
                         >
-                            <div className="relative aspect-[2/1] overflow-hidden rounded-lg">
-                                <Image
-                                    src="/router-management.png"
-                                    alt="PACE MikroTik router management table"
-                                    fill
-                                    sizes="(min-width: 1024px) 600px, calc(100vw - 48px)"
-                                    className="object-contain"
-                                />
-                            </div>
+                            <Image
+                                src="/router-management.png"
+                                alt="PACE MikroTik router management table"
+                                width={1600}
+                                height={800}
+                                className="block h-auto w-[620px] max-w-none rounded-lg sm:w-full sm:max-w-full"
+                            />
                         </motion.figure>
                     </div>
                 </div>
