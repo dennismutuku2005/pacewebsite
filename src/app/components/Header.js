@@ -16,13 +16,42 @@ const navLinks = [
 export default function Header() {
     const pathname = usePathname();
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+    const [showNotice, setShowNotice] = useState(true);
 
     useEffect(() => {
         setMobileMenuOpen(false);
     }, [pathname]);
 
     return (
-        <header className="fixed inset-x-0 top-0 z-50 border-b border-gray-200 bg-white">
+        <header className="sticky top-0 z-50 border-b border-gray-200 bg-white/95 backdrop-blur-md">
+            {/* Top Notification Bar */}
+            {showNotice && (
+                <div className="bg-primary text-white border-b border-primary-dark/40">
+                    <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2 text-xs sm:px-8 sm:text-[13px] lg:px-12">
+                        <div className="flex min-w-0 flex-1 items-center justify-center gap-2 text-center">
+                            <p className="truncate font-medium text-purple-50">
+                                <span className="font-semibold text-white">New:</span> PPPoE Virtual Wallets &amp; Parallel MikroTik Conflict Scan are live.
+                            </p>
+                            <Link
+                                href="/products"
+                                className="hidden shrink-0 items-center gap-1 text-[12px] font-semibold text-white underline underline-offset-2 transition-colors hover:text-purple-100 sm:inline-flex"
+                            >
+                                Explore
+                                <span aria-hidden="true">→</span>
+                            </Link>
+                        </div>
+                        <button
+                            type="button"
+                            onClick={() => setShowNotice(false)}
+                            aria-label="Dismiss notification"
+                            className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded text-purple-200 transition-colors hover:bg-white/15 hover:text-white cursor-pointer"
+                        >
+                            <span className="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+                        </button>
+                    </div>
+                </div>
+            )}
+
             <nav
                 aria-label="Main navigation"
                 className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12"
@@ -30,11 +59,11 @@ export default function Header() {
                 <div className="flex min-h-16 items-center justify-between gap-6">
                     <Link href="/" aria-label="PACE home" className="inline-flex shrink-0 items-center">
                         <Image
-                            src="/pace-wisp-wordmark.png"
+                            src="/pace-wisp-icon.png"
                             alt="PACE WISP"
-                            width={132}
-                            height={64}
-                            className="h-9 w-auto object-contain"
+                            width={40}
+                            height={40}
+                            className="h-9 w-9 rounded-lg object-contain"
                             priority
                         />
                     </Link>
@@ -63,7 +92,7 @@ export default function Header() {
                     <div className="flex items-center gap-3">
                         <Link
                             href="/apply"
-                            className="hidden min-h-11 items-center justify-center rounded-xl bg-primary px-5 text-sm font-semibold text-white transition-colors hover:bg-primary-hover sm:inline-flex"
+                            className="hidden min-h-10 items-center justify-center rounded-xl bg-primary px-5 text-sm font-semibold text-white transition-colors hover:bg-primary-hover sm:inline-flex"
                         >
                             Get started
                         </Link>
