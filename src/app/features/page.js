@@ -82,21 +82,21 @@ export default function Features() {
                 subtitle="High-performance billing, subscriber provisioning, and MikroTik automation tools."
             />
 
-            <section className="bg-white px-6 py-16 sm:py-20">
+            <section className="overflow-hidden bg-white px-6 py-16 sm:py-20">
                 <div className="mx-auto max-w-7xl space-y-20 lg:space-y-28">
                     <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-14">
                         <motion.figure
                             initial={{ opacity: 0, y: 12 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="overflow-x-auto rounded-xl border border-gray-200 bg-white p-1.5 sm:overflow-hidden sm:p-2"
+                            className="-mr-6 overflow-hidden rounded-l-xl rounded-r-none border border-r-0 border-gray-200 bg-white py-1.5 pl-1.5 pr-0 sm:mr-0 sm:rounded-xl sm:border-r sm:p-2"
                         >
                             <Image
                                 src="/income-analytics.png"
                                 alt="PACE income analytics and revenue trend chart"
                                 width={1600}
                                 height={800}
-                                className="block h-auto w-[620px] max-w-none rounded-lg sm:w-full sm:max-w-full"
+                                className="block h-auto w-[620px] max-w-none rounded-l-lg rounded-r-none sm:w-full sm:max-w-full sm:rounded-lg"
                             />
                         </motion.figure>
                         <motion.div
@@ -146,14 +146,14 @@ export default function Features() {
                             initial={{ opacity: 0, y: 12 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="overflow-x-auto rounded-xl border border-gray-200 bg-white p-1.5 sm:overflow-hidden sm:p-2 lg:order-2"
+                            className="-mr-6 overflow-hidden rounded-l-xl rounded-r-none border border-r-0 border-gray-200 bg-white py-1.5 pl-1.5 pr-0 sm:mr-0 sm:rounded-xl sm:border-r sm:p-2 lg:order-2"
                         >
                             <Image
                                 src="/router-management.png"
                                 alt="PACE MikroTik router management table"
                                 width={1600}
                                 height={800}
-                                className="block h-auto w-[620px] max-w-none rounded-lg sm:w-full sm:max-w-full"
+                                className="block h-auto w-[620px] max-w-none rounded-l-lg rounded-r-none sm:w-full sm:max-w-full sm:rounded-lg"
                             />
                         </motion.figure>
                     </div>

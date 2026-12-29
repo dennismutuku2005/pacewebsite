@@ -289,7 +289,7 @@ export default function ProductsPage() {
             </section>
 
             {/* Visual Platform Snapshots */}
-            <section className="border-b border-gray-200 bg-pace-mesh px-6 py-16 sm:py-20">
+            <section className="overflow-hidden border-b border-gray-200 bg-pace-mesh px-6 py-16 sm:py-20">
                 <div className="mx-auto max-w-7xl">
                     <div className="mb-10 max-w-2xl">
                         <h2 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl">
@@ -301,8 +301,8 @@ export default function ProductsPage() {
                     </div>
 
                     <div className="grid gap-6 lg:grid-cols-2">
-                        <div className="rounded-2xl border border-gray-200 bg-white p-3 sm:p-5">
-                            <div className="overflow-x-auto rounded-xl border border-gray-100 sm:overflow-hidden">
+                        <div className="overflow-hidden rounded-2xl border border-gray-200 bg-white p-3 sm:p-5">
+                            <div className="-mr-3 overflow-hidden rounded-l-xl rounded-r-none border border-r-0 border-gray-100 sm:mr-0 sm:rounded-xl sm:border-r">
                                 <Image
                                     src="/entries.png"
                                     alt="PACE live entries and subscriber session log"
@@ -317,8 +317,8 @@ export default function ProductsPage() {
                             </p>
                         </div>
 
-                        <div className="rounded-2xl border border-gray-200 bg-white p-3 sm:p-5">
-                            <div className="overflow-x-auto rounded-xl border border-gray-100 sm:overflow-hidden">
+                        <div className="overflow-hidden rounded-2xl border border-gray-200 bg-white p-3 sm:p-5">
+                            <div className="-mr-3 overflow-hidden rounded-l-xl rounded-r-none border border-r-0 border-gray-100 sm:mr-0 sm:rounded-xl sm:border-r">
                                 <Image
                                     src="/router-management.png"
                                     alt="PACE MikroTik router fleet management"
