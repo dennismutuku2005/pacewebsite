@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import WhatsAppWidget from "./components/WhatsAppWidget";
 import MotionProvider from "./components/MotionProvider";
+import ScrollToTop from "./components/ScrollToTop";
 
 export const metadata = {
   metadataBase: new URL("https://pace.co.ke"),
@@ -22,6 +23,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className="antialiased min-h-screen flex flex-col bg-background font-inter text-on-surface">
         <MotionProvider>
+          <ScrollToTop />
           <Header />
           <main className="flex-grow">
             {children}
