@@ -309,11 +309,11 @@ export default function Home() {
                             <h3 className="mt-2 text-xl font-semibold text-gray-900">Hotspot billing</h3>
                             <div className="mt-6 border-b border-gray-200 pb-6">
                                 <p className="flex flex-wrap items-baseline gap-x-2">
-                                    <span className="text-3xl font-semibold tracking-tight text-gray-900">KES 1,500</span>
-                                    <span className="text-sm text-gray-500">/ month</span>
+                                    <span className="text-3xl font-semibold tracking-tight text-gray-900">2.7%</span>
+                                    <span className="text-sm text-gray-500">/ cycle earnings</span>
                                 </p>
                                 <p className="mt-2 text-sm leading-relaxed text-gray-600">
-                                    Includes the first 110 active clients, then KES 13 per additional user.
+                                    Pay strictly 2.7% of your total paid hotspot earnings each cycle — no fixed base fee or user caps.
                                 </p>
                             </div>
                             <ul className="mt-6 space-y-3 text-sm text-gray-700">

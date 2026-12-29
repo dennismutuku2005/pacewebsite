@@ -8,7 +8,7 @@ const faqs = [
     },
     {
         question: "How much does Pace WISP cost?",
-        answer: "Our pricing is simple and transparent: KES 1,499 flat fee (up to 110 clients) + KES 5 per additional client for Hotspot, and KES 28 per PPPoE user. This ensures predictable costs as your business grows."
+        answer: "Our pricing is simple and transparent: just 2.7% of your total paid cycle earnings for Hotspot (with no fixed monthly base fee or user caps), and KES 28 per active PPPoE user."
     },
     {
         question: "Can Pace WISP integrate with my existing Routers?",

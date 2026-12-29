@@ -5,59 +5,54 @@ import PageHero from '../components/PageHero';
 import { motion } from 'framer-motion';
 
 function HotspotCalculator() {
-    const [clients, setClients] = useState(110);
+    const [earnings, setEarnings] = useState(50000);
 
-    const baseFee = 1500;
-    const limit = 110;
-    const overageRate = 13;
-
-    const overageUnits = Math.max(0, clients - limit);
-    const totalPrice = baseFee + (overageUnits * overageRate);
+    const ratePercent = 2.7;
+    const totalPrice = Math.round(earnings * (ratePercent / 100));
+    const netKept = Math.max(0, earnings - totalPrice);
 
     return (
         <div className="bg-white rounded-2xl p-8 lg:p-12 border border-gray-200 shadow-sm relative overflow-hidden">
-            <h3 className="text-xl sm:text-2xl font-semibold mb-8 text-center text-gray-900">Interactive Price Calculator</h3>
+            <h3 className="text-xl sm:text-2xl font-semibold mb-8 text-center text-gray-900">Hotspot Price Calculator</h3>
 
             <div className="max-w-md mx-auto space-y-8 relative z-10">
                 <div>
                     <label className="flex items-center justify-between text-xs sm:text-sm font-medium text-gray-700 mb-3">
-                        <span>Concurrent Users:</span>
-                        <span className="text-purple-700 text-lg font-bold tabular-nums">{clients}</span>
+                        <span>Monthly Cycle Earnings:</span>
+                        <span className="text-purple-700 text-lg font-bold tabular-nums">KES {earnings.toLocaleString()}</span>
                     </label>
                     <input
                         type="range"
                         min="0"
-                        max="1000"
-                        step="5"
-                        value={clients}
-                        onChange={(e) => setClients(parseInt(e.target.value))}
+                        max="500000"
+                        step="5000"
+                        value={earnings}
+                        onChange={(e) => setEarnings(parseInt(e.target.value, 10))}
                         className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-purple-600"
                     />
                     <div className="flex justify-between mt-2 text-[11px] text-gray-500">
-                        <span>0 users</span>
-                        <span>1,000+ users</span>
+                        <span>KES 0</span>
+                        <span>KES 500,000+</span>
                     </div>
                 </div>
 
                 <div className="bg-gray-50 rounded-xl p-6 border border-gray-200">
                     <div className="flex justify-between items-center mb-4 border-b border-gray-200 pb-4 text-xs sm:text-sm">
-                        <span className="text-gray-600">Base Fee (110 users)</span>
-                        <span className="font-semibold text-gray-900">KES 1,500</span>
+                        <span className="text-gray-600">Settlement Rate</span>
+                        <span className="font-semibold text-purple-700">2.7% of cycle earnings</span>
                     </div>
-                    {overageUnits > 0 && (
-                        <div className="flex justify-between items-center mb-4 border-b border-gray-200 pb-4 text-xs sm:text-sm">
-                            <span className="text-purple-700">Overage ({overageUnits} x KES 13)</span>
-                            <span className="font-semibold text-purple-700">+ KES {(overageUnits * overageRate).toLocaleString()}</span>
-                        </div>
-                    )}
+                    <div className="flex justify-between items-center mb-4 border-b border-gray-200 pb-4 text-xs sm:text-sm">
+                        <span className="text-gray-600">You Keep (97.3%)</span>
+                        <span className="font-semibold text-emerald-700">KES {netKept.toLocaleString()}</span>
+                    </div>
                     <div className="pt-2 flex justify-between items-center">
-                        <span className="text-gray-900 font-semibold text-sm sm:text-base">Estimated Total</span>
+                        <span className="text-gray-900 font-semibold text-sm sm:text-base">Estimated Cycle Bill</span>
                         <span className="text-2xl sm:text-3xl font-bold text-gray-900 tabular-nums">KES {totalPrice.toLocaleString()}</span>
                     </div>
                 </div>
 
                 <p className="text-center text-xs text-gray-600 leading-relaxed">
-                    Pay a flat KES 1,500 for the first 110 clients. Beyond that, just KES 13 per user.
+                    No flat base fee or user caps — pay strictly 2.7% of your total paid hotspot earnings each cycle.
                 </p>
             </div>
         </div>
@@ -94,18 +89,18 @@ export default function PricingPage() {
 
                             <div className="mb-8 border-b border-gray-200 pb-6">
                                 <div className="flex items-baseline gap-2 mb-2">
-                                    <span className="text-4xl sm:text-5xl font-bold tracking-tight text-gray-900">1,500</span>
-                                    <span className="text-sm font-medium text-gray-600">KES / mo</span>
+                                    <span className="text-4xl sm:text-5xl font-bold tracking-tight text-gray-900">2.7%</span>
+                                    <span className="text-sm font-medium text-gray-600">of cycle earnings</span>
                                 </div>
-                                <p className="text-xs text-gray-600 font-normal">Monthly flat fee for up to 110 concurrent users</p>
+                                <p className="text-xs text-gray-600 font-normal">Pay only as you earn — no fixed monthly base fee</p>
                             </div>
 
                             <div className="space-y-3 mb-8 flex-grow">
                                 {[
-                                    "Up to 110 concurrent clients covered",
-                                    "KES 13 per additional active user",
-                                    "Zero hidden transaction fees",
-                                    "Integrated STK Push Included",
+                                    "Strictly 2.7% of total paid cycle earnings",
+                                    "Unlimited concurrent hotspot clients",
+                                    "No minimum fee or user-cap overages",
+                                    "Integrated M-Pesa STK Push included",
                                     "24/7 technical support"
                                 ].map((feature, i) => (
                                     <div key={i} className="flex items-start gap-3 text-xs sm:text-sm text-gray-700">
