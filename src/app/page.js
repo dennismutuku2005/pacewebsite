@@ -116,15 +116,15 @@ export default function Home() {
                         initial={prefersReducedMotion ? false : { opacity: 0, y: 8 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: prefersReducedMotion ? 0 : 0.35, delay: prefersReducedMotion ? 0 : 0.04, ease: "easeOut" }}
-                        className="mx-auto mt-10 max-w-6xl sm:mt-14"
+                        className="mt-10 -mr-6 sm:mx-auto sm:mt-14 sm:max-w-6xl"
                     >
-                        <div className="overflow-x-auto rounded-xl border border-gray-200 bg-white p-1.5 sm:overflow-hidden sm:p-2">
+                        <div className="overflow-hidden rounded-l-xl rounded-r-none border border-r-0 border-gray-200 bg-white py-1.5 pl-1.5 pr-0 sm:rounded-xl sm:border-r sm:p-2">
                             <Image
                                 src="/hero.png"
                                 alt="PACE dashboard showing billing and network management tools"
                                 width={1900}
                                 height={800}
-                                className="block h-auto w-[680px] max-w-none rounded-lg sm:w-full sm:max-w-full"
+                                className="block h-auto w-[680px] max-w-none rounded-l-lg rounded-r-none sm:w-full sm:max-w-full sm:rounded-lg"
                                 priority
                             />
                         </div>
@@ -166,7 +166,7 @@ export default function Home() {
             </section>
 
             {/* LIVE SESSION ENTRIES SHOWCASE */}
-            <section className="border-b border-gray-200 bg-white px-4 py-16 sm:px-6 sm:py-24">
+            <section className="overflow-hidden border-b border-gray-200 bg-white px-4 py-16 sm:px-6 sm:py-24">
                 <div className="mx-auto w-full max-w-[1600px]">
                     <motion.div {...revealProps()} className="mb-8 grid items-end gap-6 lg:grid-cols-2 lg:gap-12">
                         <h2 className="max-w-2xl text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl">
@@ -176,20 +176,20 @@ export default function Home() {
                             Inspect customer phone numbers, M-Pesa transaction codes, shared multi-device slots, reinitialize sessions, or revoke entries cleanly with full router synchronization.
                         </p>
                     </motion.div>
-                    <motion.figure {...revealProps(0.04)} className="overflow-x-auto rounded-xl border border-gray-200 bg-white p-1.5 sm:overflow-hidden sm:p-2">
+                    <motion.figure {...revealProps(0.04)} className="-mr-4 overflow-hidden rounded-l-xl rounded-r-none border border-r-0 border-gray-200 bg-white py-1.5 pl-1.5 pr-0 sm:mr-0 sm:rounded-xl sm:border-r sm:p-2">
                         <Image
                             src="/entries.png"
                             alt="PACE real-time hotspot and subscriber connection entries log"
                             width={1600}
                             height={800}
-                            className="block h-auto w-[680px] max-w-none rounded-lg sm:w-full sm:max-w-full"
+                            className="block h-auto w-[680px] max-w-none rounded-l-lg rounded-r-none sm:w-full sm:max-w-full sm:rounded-lg"
                         />
                     </motion.figure>
                 </div>
             </section>
 
             {/* INCOME ANALYTICS */}
-            <section className="border-b border-gray-200 bg-white px-4 py-16 sm:px-6 sm:py-24">
+            <section className="overflow-hidden border-b border-gray-200 bg-white px-4 py-16 sm:px-6 sm:py-24">
                 <div className="mx-auto w-full max-w-[1600px]">
                     <motion.div {...revealProps()} className="mb-8 grid items-end gap-6 lg:grid-cols-2 lg:gap-12">
                         <h2 className="max-w-2xl text-3xl font-semibold leading-tight tracking-tight text-gray-900 sm:text-4xl">
@@ -199,20 +199,20 @@ export default function Home() {
                             Review revenue across different periods, compare router performance, inspect M-Pesa callback logs, and export clean PDF reports from one workspace.
                         </p>
                     </motion.div>
-                    <motion.figure {...revealProps(0.04)} className="overflow-x-auto rounded-xl border border-gray-200 bg-white p-1.5 sm:overflow-hidden sm:p-2">
+                    <motion.figure {...revealProps(0.04)} className="-mr-4 overflow-hidden rounded-l-xl rounded-r-none border border-r-0 border-gray-200 bg-white py-1.5 pl-1.5 pr-0 sm:mr-0 sm:rounded-xl sm:border-r sm:p-2">
                         <Image
                             src="/income-analytics.png"
                             alt="PACE income analytics with revenue summaries and trend chart"
                             width={1600}
                             height={800}
-                            className="block h-auto w-[680px] max-w-none rounded-lg sm:w-full sm:max-w-full"
+                            className="block h-auto w-[680px] max-w-none rounded-l-lg rounded-r-none sm:w-full sm:max-w-full sm:rounded-lg"
                         />
                     </motion.figure>
                 </div>
             </section>
 
             {/* MIKROTIK FLEET & DIAGNOSTICS (DARK MESH) */}
-            <section className="bg-pace-mesh-dark px-4 py-16 sm:px-6 sm:py-24 lg:py-28">
+            <section className="overflow-hidden bg-pace-mesh-dark px-4 py-16 sm:px-6 sm:py-24 lg:py-28">
                 <div className="mx-auto w-full max-w-[1600px]">
                     <motion.div {...revealProps()} className="mb-8 grid items-end gap-6 text-white lg:grid-cols-2 lg:gap-12">
                         <h2 className="max-w-2xl text-3xl font-semibold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
@@ -231,13 +231,13 @@ export default function Home() {
                             </Link>
                         </div>
                     </motion.div>
-                    <motion.figure {...revealProps(0.04)} className="overflow-x-auto rounded-xl border border-white/20 bg-white p-1.5 sm:overflow-hidden sm:p-2">
+                    <motion.figure {...revealProps(0.04)} className="-mr-4 overflow-hidden rounded-l-xl rounded-r-none border border-r-0 border-white/20 bg-white py-1.5 pl-1.5 pr-0 sm:mr-0 sm:rounded-xl sm:border-r sm:p-2">
                         <Image
                             src="/router-management.png"
                             alt="PACE router management showing device status, health, and payment configuration"
                             width={1600}
                             height={800}
-                            className="block h-auto w-[680px] max-w-none rounded-lg sm:w-full sm:max-w-full"
+                            className="block h-auto w-[680px] max-w-none rounded-l-lg rounded-r-none sm:w-full sm:max-w-full sm:rounded-lg"
                         />
                     </motion.figure>
                 </div>
